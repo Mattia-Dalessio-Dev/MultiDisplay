@@ -27,9 +27,9 @@ replacement = """    // MultiDisplay: experimental resolution routing
     auto &monitor = session->config.monitor;
 
     if (monitor.width == 2360 && monitor.height == 1640) {
-      monitor.multidisplay_output = "Meta-1";
-    } else if (monitor.width == 3120 && monitor.height == 1440) {
       monitor.multidisplay_output = "Meta-0";
+    } else if (monitor.width == 3120 && monitor.height == 1440) {
+      monitor.multidisplay_output = "Meta-1";
     }
 
     BOOST_LOG(info)
