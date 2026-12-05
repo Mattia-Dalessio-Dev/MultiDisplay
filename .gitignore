@@ -1,3 +1,6 @@
 /workspace/
 /build/
 *.log
+__pycache__/
+*.pyc
+/write_file_test_*.txt
